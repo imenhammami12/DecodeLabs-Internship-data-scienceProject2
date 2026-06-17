@@ -137,6 +137,5 @@ Final Evaluation on Untouched Test Set
 ## 👩‍💻 Author
 **Imen Hammami**
 Data Science Intern @ DecodeLabs 2026
-🔗 [Portfolio](https://loquacious-travesseiro-9ec5ba.netlify.app/)
-🔗 [LinkedIn](https://www.linkedin.com/in/hammami-imen-939559221/)
-🔗 [GitHub](https://github.com/imenhammami12)
+🔗 [Portfolio](https://imenhammami.netlify.app)
+🔗 [LinkedIn](https://www.linkedin.com/in/hammamiimen)
